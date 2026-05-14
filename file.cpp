@@ -11,6 +11,11 @@ class Node{
     }
 };
 
+//stack class
+class stack{
+
+};
+
 int main(){
 
 }
