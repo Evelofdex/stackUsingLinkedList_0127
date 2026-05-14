@@ -18,7 +18,7 @@ class stack{
 
     public:
     stack(){
-        
+        top = NULL;
     }
 };
 
