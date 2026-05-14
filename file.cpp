@@ -20,6 +20,9 @@ class stack{
     stack(){
         top = NULL;
     }
+    int push(){
+        
+    }
 };
 
 int main(){
