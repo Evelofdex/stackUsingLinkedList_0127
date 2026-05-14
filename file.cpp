@@ -17,7 +17,9 @@ class stack{
     Node *top;
 
     public:
-    
+    stack(){
+        
+    }
 };
 
 int main(){
