@@ -7,7 +7,7 @@ class Node{
     Node *next;
 
     Node(){
-        
+        next = NULL;
     }
 };
 
