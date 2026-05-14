@@ -13,7 +13,8 @@ class Node{
 
 //stack class
 class stack{
-
+    private:
+    
 };
 
 int main(){
